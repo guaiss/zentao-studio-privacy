@@ -27,10 +27,10 @@
 </style></head><body><div class="wrap">
 <div class="brand"><img src="zt.svg" alt=""><b>Hop</b></div>
 <h1>Hop — Privacy Policy</h1>
-<p><em>Last updated: 2026-10-29 · Publisher: ZenTao Studio</em></p>
-<p>Hop is a network diagnostics toolkit (traceroute/MTR, ping, TCP ping, DNS, whois, LAN devices, Wake-on-LAN). Short version: <b>Hop collects nothing about you.</b> It has no account, no ads, no analytics and no crash-reporting SDKs, and it never asks for your location.</p>
+<p><em>Last updated: 2026-12-02 · Publisher: ZenTao Studio</em></p>
+<p>Hop is a network diagnostics toolkit (traceroute/MTR, ping, TCP ping, DNS, whois, LAN devices, Wake-on-LAN and Wi-Fi Analyzer). ZenTao Studio does not collect your Wi-Fi scan results, coverage measurements or floor plans. Hop has no account, ads, analytics or crash-reporting SDKs.</p>
 <h2>What Hop sends, and to whom</h2>
-<p>Hop only sends network traffic when <b>you</b> start a tool, and only to the destinations that tool needs:</p>
+<p>The overview checks the latency to your router and public connectivity targets while it is visible. Other tools contact the destinations needed for the test you start.</p>
 <ul>
 <li><b>Ping, traceroute, TCP ping, port scanner:</b> probes to the host you typed.
 <li><b>DNS lookup:</b> your question to the DNS server you chose (your network&#x27;s, or a public one such as Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9, OpenDNS, AliDNS).
@@ -38,13 +38,16 @@
 <li><b>&quot;Show my public IP&quot;:</b> one DNS question to OpenDNS (<code>myip.opendns.com</code>).
 <li><b>Whois:</b> the domain or address you entered, sent to <code>whois.iana.org</code> and the registry it refers to.
 <li><b>Devices on my network:</b> probes and name queries (mDNS, NetBIOS, reverse DNS) inside your own local network only.
+<li><b>Speed test:</b> when you start it, Hop exchanges test bytes directly with Cloudflare. Cloudflare receives your IP address and test traffic. Hop calculates the results on the device and sends no Wi-Fi names, signal data or survey data with the test.
+<li><b>Local speed test:</b> two devices running Hop exchange generated test bytes over the local network when you start and pair the test. The peer sees the connection address. The test does not transfer your files or survey data.
 <li><b>Wake-on-LAN:</b> a broadcast packet on your local network.
 </ul>
 <p>These are standard internet protocols answered by those operators under their own policies. Hop adds no identifiers of its own and Zentao Studio receives none of this traffic.</p>
 <h2>What stays on your phone</h2>
-<p>The hosts you used recently (to offer them again) and the Wake-on-LAN devices you saved. They never leave the device and are excluded from cloud backup. Settings → Clear recent hosts removes the history; uninstalling Hop removes everything.</p>
+<p>The hosts you used recently (to offer them again) and the Wake-on-LAN devices you saved. They never leave the device and are excluded from cloud backup. Settings → Clear recent hosts removes the history; uninstalling Hop removes the data stored by the app.</p>
+<p>Wi-Fi Analyzer processes SSIDs, BSSIDs, signal strength and radio details on your device. Signal history stays in memory. Coverage surveys save your chosen floor plan and manually marked points with signal readings and network identifiers in Hop’s private storage, outside cloud backup. You can delete each survey in Hop. Project exports can include the floor plan, recorded network identifiers, measurements, scale, walls and planned access points. Exported documents remain in the destination you choose, including after uninstalling Hop.</p>
 <h2>Permissions</h2>
-<p>Internet and network/Wi-Fi state (to run the tools and show network info) and Wi-Fi multicast (to hear device names announced over mDNS). No location, contacts, storage or phone permissions.</p>
+<p>Internet and network/Wi-Fi state (to run the tools and show network info) and Wi-Fi multicast (to hear device names announced over mDNS). Android requires precise location permission and the system Location switch for nearby Wi-Fi scanning. Hop requests foreground location only when you choose to scan in Wi-Fi Analyzer. Hop does not request background location or read GPS coordinates. The other tools work without location permission. Floor plans are selected with the system file picker. On Android 17 and later, local-network tools request Nearby devices access to communicate with equipment on your LAN.</p>
 <h2>Purchases</h2>
 <p>Hop Pro is bought through Google Play. Google processes the payment under its own privacy policy; Hop only learns whether the purchase exists.</p>
 <h2>Children</h2>
